@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+.header {
+  display: flex;
+  background-color: #131921;
+  height: 5rem;
+  align-items: center;
+  padding: 0 1rem;
+}
+.header img {
+  margin-top: 0.5rem;
+  height: 3rem;
+}
+.header div {
+  padding: 1rem;
+}
+.grow1 {
+  flex-grow: 1;
+}
+.grow2 {
+  flex-grow: 4;
+}
+.search-container {
+  background-color: white;
+  border-radius: 5px;
+  color: gray;
+  margin-right: 15rem;
+}
+.white {
+  color: white;
+}
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+.item-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  margin-left: 0;
+  box-sizing: border-box;
+  border: 1px solid lightgray;
+
+  padding: 1rem;
+}
+.image-container {
+  display: flex;
+  align-self: center;
+  height: 230px;
+}
+.item-container img {
+  max-width: 100%;
+  max-height: 230px;
+  align-self: center;
+}
+.item-container div {
+  font-size: 0.9rem;
+  margin-top: 0.7rem;
+}
+.cart-item {
+  margin: 10px;
+  padding: 5px;
+  display: grid;
+  grid-template-columns: 100px auto 50px;
+  gap: 10px;
+  align-items: center;
+  border: 1px solid lightgray;
+}
